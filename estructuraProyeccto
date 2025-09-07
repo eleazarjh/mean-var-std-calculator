@@ -1,0 +1,6 @@
+mean-var-std-calculator/
+├── mean_var_std.py
+├── main.py
+├── test_module.py
+├── README.md
+└── .gitignore
